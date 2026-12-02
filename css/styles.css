@@ -380,8 +380,16 @@ main {
 
 .hero-headline {
   margin-top: 1.25rem;
-  max-width: 30ch; /* "ch" ≈ width of one character, so this limits the line to ~30 characters */
+  max-width: 40ch; /* "ch" ≈ width of one character, so this limits the line to ~40 characters */
   font-size: clamp(1.2rem, 3vw, 1.6rem);
+  color: var(--muted);
+}
+
+/* The smaller supporting sentence under the headline. */
+.hero-subline {
+  margin-top: 0.75rem;
+  max-width: 56ch;
+  font-size: 1rem;
   color: var(--muted);
 }
 
