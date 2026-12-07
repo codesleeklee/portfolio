@@ -680,6 +680,13 @@ main {
   color: var(--muted);
 }
 
+/* "Visit site" link for projects that are live, such as Gadabuy. */
+.project-link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
 /* The <details> case study. */
 .case-study {
   margin-top: 1.25rem;
@@ -784,11 +791,15 @@ main {
   margin-bottom: 1.5rem;
 }
 
+.contact-email {
+  word-break: break-all; /* lets a long email wrap on very small phones */
+}
+
 .contact-list {
   display: flex;
   flex-wrap: wrap;
   gap: 1.5rem;
-  margin: 0; /* the line above already leaves space */
+  margin: 1.75rem 0 0;
   padding: 0;
   list-style: none;
   color: var(--muted);
