@@ -661,7 +661,7 @@ main {
   color: var(--muted);
 }
 
-/* "My role" follows "What it does" closely, so the two read as a pair. */
+/* "My highlights" follows "What it does" closely, so the two read as a pair. */
 .project-part {
   margin-top: 0.5rem;
 }
