@@ -91,7 +91,7 @@ document.querySelector("#year").textContent = new Date().getFullYear();
 
 /* ---------------------------------------------------------
    4. LOCAL TIME
-   Shows the current time in Abuja (the Africa/Lagos time zone, GMT+1),
+   Shows the current time in the Africa/Lagos time zone (GMT+1),
    whatever time zone the visitor is in, and refreshes it every 15 seconds.
    --------------------------------------------------------- */
 
