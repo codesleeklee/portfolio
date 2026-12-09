@@ -4,6 +4,7 @@
     1. The light/dark mode toggle button
     2. The mobile menu (hamburger) button
     3. The current year in the footer
+    4. The live local time in the Contact section
 
   This file is loaded with "defer", so by the time it runs, all the HTML
   exists and document.querySelector can find every element.
@@ -87,3 +88,29 @@ document.addEventListener("keydown", function (event) {
    --------------------------------------------------------- */
 
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+/* ---------------------------------------------------------
+   4. LOCAL TIME
+   Shows the current time in Abuja (the Africa/Lagos time zone, GMT+1),
+   whatever time zone the visitor is in, and refreshes it every 15 seconds.
+   --------------------------------------------------------- */
+
+const timeEl = document.querySelector("#local-time");
+
+if (timeEl && window.Intl) {
+  const formatter = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Africa/Lagos",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: true,
+  });
+
+  function updateLocalTime() {
+    // e.g. "05:09 PM" becomes "05:09 pm"
+    timeEl.textContent = formatter.format(new Date()).toLowerCase();
+  }
+
+  updateLocalTime();
+  timeEl.parentElement.hidden = false; // reveal the " · 05:09 pm" part only once it has a value
+  setInterval(updateLocalTime, 15000);
+}

@@ -808,12 +808,6 @@ main {
   gap: 0.75rem;
 }
 
-/* The one-line prompt under Services. */
-.services-cta {
-  margin-top: 1rem;
-  color: var(--muted);
-}
-
 /* Recommendation: a bordered card under the credentials. */
 .recommendation {
   margin: 1.25rem 0 0;
