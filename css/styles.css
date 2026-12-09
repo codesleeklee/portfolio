@@ -661,6 +661,16 @@ main {
   color: var(--muted);
 }
 
+/* "My role" follows "What it does" closely, so the two read as a pair. */
+.project-part {
+  margin-top: 0.5rem;
+}
+
+.project-summary strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* Tags: small mono-font pills. */
 .tag-list {
   display: flex;
@@ -791,8 +801,38 @@ main {
   margin-bottom: 1.5rem;
 }
 
-.contact-email {
-  word-break: break-all; /* lets a long email wrap on very small phones */
+/* Book a call and Connect on LinkedIn, side by side (they wrap on narrow phones). */
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* The one-line prompt under Services. */
+.services-cta {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+/* Recommendation: a bordered card under the credentials. */
+.recommendation {
+  margin: 1.25rem 0 0;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.recommendation blockquote {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.recommendation figcaption {
+  margin-top: 0.85rem;
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 
 .contact-list {
